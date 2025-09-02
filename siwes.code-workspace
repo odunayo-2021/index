@@ -1,0 +1,13 @@
+{
+	"folders": [
+		{
+			"path": "."
+		},
+		{
+			"path": "../SIWES TECH"
+		}
+	],
+	"settings": {
+		"liveServer.settings.multiRootWorkspaceName": "siwes"
+	}
+}
